@@ -18,7 +18,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 - Per-layer synthesis engine: two oscillators with SHAPE MOD and SYNC, SUB OCTAVE, Gaussian NOISE, 2-pole or 4-pole Curtis-style OTA low-pass filter with AUDIO MOD, three envelopes, four LFOs, eight modulation slots, onboard effect, arpeggiator, gated sequencer, and poly sequencer.
 - Global polyphony selectable between 8, 16, and 24 voices (12 per layer in Stack/Split), plus mono and polyphonic UNISON (2 to 24 voices) with Rev2 KEY MODE, CHORD memory, and UNISON DETUNE.
 - Pre-loaded with Alan Marcero's 128 Prophet '08 factory programs (2-001 through 2-128), played in '08 mode when loaded from '08 dumps, with `.oamr2`, `.syx`, and `.mid` import/export.
-- Two-page panel: FRONT replicates the Rev2 desktop module; EDIT exposes every Layer A and Layer B parameter across three views, with right-click Lock Param, CC Assignment, and Value submenus.
+- Two-page panel: FRONT replicates the Rev2 panel; EDIT exposes every Layer A and Layer B parameter across three views, with right-click Lock Param, CC Assignment, and Value submenus. Both pages sit above a Prophet Rev2 61-key onscreen keyboard (C2-C7) with full-height walnut end cheeks and matte-black knurled PITCH and MOD wheels.
 
 ## Screenshots
 
