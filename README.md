@@ -1,8 +1,8 @@
 # OpenAM-R2
 
-Bi-timbral clean-room polysynth plugin modeled on the Sequential Prophet Rev2, pre-loaded with Alan Marcero's 128 Prophet '08 programs. No proprietary firmware or ROM files are required. It plays '08 dumps in a dedicated '08 mode and reads both Prophet '08 and Prophet Rev2 SysEx program dumps.
+Bi-timbral clean-room polysynth plugin modeled on the Prophet Rev2, pre-loaded with Alan Marcero's 128 Prophet '08 programs. No proprietary firmware or ROM files are required. It plays '08 dumps in a dedicated '08 mode and reads both Prophet '08 and Prophet Rev2 SysEx program dumps.
 
-Unofficial project: not made, endorsed, or supported by Sequential.
+Unofficial clean-room project: unaffiliated with and not endorsed or supported by any hardware manufacturer.
 
 ![OpenAM-R2 front panel](docs/screenshots/preview.png)
 
@@ -16,7 +16,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 
 - Two independent layers (A and B) playable in Single, Stack (`STACK A+B`), or Split (`SPLIT A|B`) mode.
 - Per-layer synthesis engine: two oscillators with SHAPE MOD and SYNC, SUB OCTAVE, Gaussian NOISE, 2-pole or 4-pole Curtis-style OTA low-pass filter with AUDIO MOD, three envelopes, four LFOs, eight modulation slots, onboard effect, arpeggiator, gated sequencer, and poly sequencer.
-- Global polyphony selectable between 8, 16, and 24 voices (12 per layer in Stack/Split), plus mono and polyphonic UNISON (2 to 24 voices) with Rev2 KEY MODE, CHORD memory, UNISON DETUNE, and selectable Classic or Analog (`Analog 60%` / `Analog full detune`) Unison Models in Extended Settings.
+- Global polyphony selectable between 8, 16, and 24 voices (12 per layer in Stack/Split), plus mono and polyphonic UNISON (2 to 24 voices) with direct front-panel `UNISON`, `POLY`, `ANALOG`, `VOICES`, `DETUNE`, and `SPREAD` controls, Rev2 KEY MODE, CHORD memory, and selectable **Analog 60%** (default), **Analog Full**, or **Classic** Unison Models.
 - Pre-loaded with Alan Marcero's 128 Prophet '08 factory programs (2-001 through 2-128), played in '08 mode when loaded from '08 dumps, with `.oamr2`, `.syx`, and `.mid` import/export.
 - Two-page panel: FRONT replicates the Rev2 panel; EDIT exposes every Layer A and Layer B parameter across three views, with right-click Lock Param, CC Assignment, and Value submenus. Both pages sit above a Prophet Rev2 61-key onscreen keyboard (C2-C7) with full-height walnut end cheeks and matte-black knurled PITCH and MOD wheels.
 
@@ -52,4 +52,4 @@ User `.oamr2`, `.syx`, and `.mid` programs load from `Documents/OpenAM-R2/Progra
 
 ## License and notice
 
-Released under the Mozilla Public License 2.0 (MPL-2.0), continuing from REEVES. Bundled UI font (`Saira`) uses the SIL Open Font License 1.1. Prophet, Prophet '08, Prophet Rev2, and Sequential are trademarks of Sequential LLC and are used only for factual reference.
+Released under the Mozilla Public License 2.0 (MPL-2.0), continuing from REEVES. Bundled UI font (`Saira`) uses the SIL Open Font License 1.1. Prophet, Prophet '08, and Prophet Rev2 are product model names used solely for factual compatibility reference.
